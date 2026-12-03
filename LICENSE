@@ -1,6 +1,6 @@
 Avenlet 用户许可协议
 
-版本：2026 年 11 月 30 日
+版本：2026 年 12 月 3 日
 
 【重要提示】请在安装或使用 Avenlet 之前仔细阅读本协议，特别是以粗体标出的、免除或限制责任以及限制你权利的条款。你安装、复制或使用本软件，即表示你已阅读并同意本协议；如果不同意，请不要安装或使用本软件。
 
@@ -36,11 +36,11 @@ Avenlet 用户许可协议
 
 4.2 本软件只在下列情况下联网：
 
-（1）你在「HTTP 调试」中发送请求；
+（1）你在「HTTP 调试」中发送请求，以及「定时任务」到点发送你设置的网页请求；
 
 （2）你使用「包名搜索」查询应用市场；
 
-（3）你使用 AI 功能（包括「Agent」「翻译」、「快捷面板」里的翻译，「待办」里的 AI 整理、拆成子任务、写总结，以及「知识库」的向量化和重排序）时，连接你在「设置 › AI」中配置的服务商，以及你添加的网络 MCP 服务器；「Agent」使用联网搜索时，由服务商代你上网搜索；
+（3）你使用 AI 功能（包括「Agent」、「定时任务」中的 AI 任务、「翻译」、「快捷面板」里的翻译，「待办」里的 AI 整理、拆成子任务、写总结，以及「知识库」的向量化和重排序）时，连接你在「设置 › AI」中配置的服务商，以及你添加的网络 MCP 服务器；「Agent」使用联网搜索时，由服务商代你上网搜索；
 
 （4）你使用「邮件」时：连接你添加、导入的邮箱的收信和发信服务器（Outlook 邮箱一般通过微软的 Microsoft Graph 接口收发信，在浏览器中登录的 Gmail 邮箱一般通过 Google 的 Gmail 接口发信）；在浏览器中登录 Gmail、Outlook 时打开 Google、微软的登录页面，这样登录的邮箱和导入的 Outlook 邮箱此后按需向 Google、微软续期授权，删除在浏览器中登录的 Gmail 邮箱时向 Google 撤销授权；正在收信的邮箱在后台保持连接，接收新邮件；没有收信的 Outlook 邮箱每天检查一次是否仍能使用；默认从通知类邮件发件方的网站下载网站图标（可以在「设置 › 数据与隐私」中关闭）；你选择显示远程图片时，下载邮件中的图片；你写邮件时粘贴网上的图片、继续编辑网页版的草稿时，下载其中的图片；
 
@@ -52,7 +52,7 @@ Avenlet 用户许可协议
 
 在「快捷面板」中进行网页搜索或打开网址时，本软件只是用你的默认浏览器打开相应网页，由浏览器联网，你搜索的内容会发送给你选择的搜索引擎。
 
-「Agent」运行的命令和由它启动的程序（例如下载依赖、推送代码）可能自行联网，连接到哪里由这些命令和程序决定，与你自己运行它们相同；其中推送代码、执行下载的脚本等操作会先问你（见 4.3）。
+「Agent」运行的命令、你在「定时任务」中写的脚本，以及由它们启动的程序（例如下载依赖、推送代码）可能自行联网，连接到哪里由这些命令和程序决定，与你自己运行它们相同；其中「Agent」推送代码、执行下载的脚本等操作会先问你（见 4.3）。
 
 4.3 使用「Agent」和其他 AI 功能时：
 
@@ -69,6 +69,8 @@ Avenlet 用户许可协议
 （6）你添加的 MCP 服务器可能是在你电脑上运行的程序，也可能是网络服务，由你自行选择并负责。
 
 （7）「Agent」的会话和日志、工具的完整输出、修改文件前的快照，以不加密的形式保存在你电脑上的应用数据目录中；API 密钥和 MCP 服务器的敏感配置保存在 Windows 凭据管理器中；请求留档只保存在内存中，退出本软件即清除。
+
+（8）「定时任务」到点运行时没有人能确认：需要先问你的操作一律不执行，记录下来供你查看；你之后在该会话中继续对话时，照常先问你。你点「现在跑一次」时，可以同意「这个任务以后都允许」，此后该任务到点运行时，同类操作不再问你，你可以在任务详情中逐条撤销；每次都会先问你的操作不能这样同意。你在「定时任务」中写的脚本，由本软件按时以你的 Windows 账户直接运行，不经过上述规则。你勾选「用管理员权限跑」的脚本，保存时本软件会先请你确认，Windows 也可能按你的「用户账户控制」设置再请你确认一次；确认后，本软件以管理员权限在 Windows 计划任务中登记一条以最高权限运行的任务，并把脚本保存在只有管理员能修改的「%ProgramData%\Avenlet」文件夹中，此后到点由 Windows 以管理员权限运行，不再问你；「Agent」不能取得管理员权限，也不能改变脚本做什么。以管理员权限运行的脚本能改动整台电脑，请只勾选你信得过的脚本。你勾选「到点叫醒电脑」时，本软件在 Windows 计划任务中为该任务登记唤醒，电脑睡眠时会被提前唤醒。卸载本软件时，这些计划任务和脚本一并删除。任务、运行记录以及脚本和网页请求的输出，以不加密的形式保存在你电脑上的应用数据目录中；网页请求中你标为密钥的请求头保存在 Windows 凭据管理器中。
 
 4.4 「对外 MCP」默认关闭。开启后，本软件只在本机地址 127.0.0.1 上接受带令牌的请求，把你开放的工具提供给你电脑上的其他程序（例如 Claude Code、Codex）调用；这些程序取得的内容会按它们自己的设置发送给它们连接的服务，适用这些程序和服务的条款。令牌保存在 Windows 凭据管理器中。开放的工具包括知识库的列出、搜索和读取；只有你在知识库设置中打开了「给 AI 编程助手查」、且未标为敏感的知识库，才能被读取。开放的工具还包括操作手机的工具：可以读取连着的手机的屏幕内容、模拟点击和输入、往手机写文件、在手机上执行命令，这些内容同样会按这些程序自己的设置发送给它们连接的服务。这类工具随「对外 MCP」一起默认开放，可以逐个关闭；它们分不清哪台手机可以改动，连接不能改动的手机时请先关闭。开放的工具还包括邮件的搜索、阅读和起草（不包括发送）。这类工具默认关闭，需要你在「对外 MCP」的设置中单独打开；打开后，调用它们的程序可以读取你的邮件、在你的草稿箱中起草邮件，本软件不再逐次询问，只记录哪个程序在什么时间读取了哪些邮件、起草了哪些邮件，记录保留 30 天，可以在「设置 › 数据与隐私」中查看和清空。
 
@@ -102,7 +104,7 @@ Avenlet 用户许可协议
 
 （3）删除邮箱时，本软件删除它在你电脑上缓存的邮件、它的设置、保存的密码和登录授权；在浏览器中登录的 Gmail 邮箱，同时向 Google 撤销授权。服务器上的邮件不受影响。
 
-4.9 你可以在「设置 › 数据与隐私」中把数据备份成一个 zip 文件。备份文件不加密，包含「Agent」的会话、待办、知识库的设置和导入的文件、邮件的设置、规则和草稿，以及其他设置和草稿等内容，请妥善保管；知识库的索引不在备份中，恢复后会重新建立，需要重新向量化；「Agent」工具的完整输出、修改文件前的快照和临时文件夹中的文件，缓存的邮件，Windows 凭据管理器中的密码和密钥，以及剪贴板历史，也不在备份中。从备份恢复会替换当前的数据，替换前会把当前的数据另存一份；恢复不会改动凭据管理器中的内容。此外，「Agent」会话、待办、知识库和邮件设置的数据库每天第一次打开时，会在你的电脑上自动备份一份。
+4.9 你可以在「设置 › 数据与隐私」中把数据备份成一个 zip 文件。备份文件不加密，包含「Agent」的会话和定时任务、待办、知识库的设置和导入的文件、邮件的设置、规则和草稿，以及其他设置和草稿等内容，请妥善保管；知识库的索引不在备份中，恢复后会重新建立，需要重新向量化；「Agent」工具和定时任务的完整输出、修改文件前的快照和临时文件夹中的文件，缓存的邮件，Windows 凭据管理器中的密码和密钥，以及剪贴板历史，也不在备份中。从备份恢复会替换当前的数据，替换前会把当前的数据另存一份；恢复不会改动凭据管理器中的内容。此外，「Agent」会话和定时任务、待办、知识库和邮件设置的数据库每天第一次打开时，会在你的电脑上自动备份一份。
 
 4.10 设置、草稿等内容保存在你电脑上的应用数据目录；你勾选“记住密码”时的密码，以及邮箱的密码和登录授权，保存在 Windows 凭据管理器中。卸载时可以选择是否一并删除应用数据目录；保存在 Windows 凭据管理器中的内容不会随卸载删除，可以先在本软件中删除，或在 Windows 的「凭据管理器」中删除。
 
@@ -178,7 +180,7 @@ Avenlet 用户许可协议
 
 Avenlet End User License Agreement (English translation)
 
-Version: November 30, 2026. This translation is for reference only. If it differs from the Chinese version, the Chinese version prevails.
+Version: December 3, 2026. This translation is for reference only. If it differs from the Chinese version, the Chinese version prevails.
 
 IMPORTANT: Please read this agreement carefully before installing or using Avenlet, especially the terms in bold that exclude or limit liability or restrict your rights. By installing, copying or using the Software you agree to this agreement. If you do not agree, do not install or use the Software.
 
@@ -214,11 +216,11 @@ IMPORTANT: Please read this agreement carefully before installing or using Avenl
 
 4.2 The Software connects to the network only when:
 
-(1) you send a request in HTTP Debugger;
+(1) you send a request in HTTP Debugger, or a scheduled task sends the web request you set up at its time;
 
 (2) you use App Search to query app stores;
 
-(3) you use AI features (Agent, Translate, translation in the Quick Panel, the AI organize, split into subtasks and summary features in To-do, and the embedding and reranking in Knowledge Base), which connect to the providers you configure in Settings › AI and to the network MCP servers you add; when Agent uses web search, the provider searches the web for you;
+(3) you use AI features (Agent, AI tasks in Scheduled Tasks, Translate, translation in the Quick Panel, the AI organize, split into subtasks and summary features in To-do, and the embedding and reranking in Knowledge Base), which connect to the providers you configure in Settings › AI and to the network MCP servers you add; when Agent uses web search, the provider searches the web for you;
 
 (4) you use Mail: it connects to the incoming and outgoing mail servers of the mailboxes you add or import (Outlook mailboxes usually send and receive through Microsoft’s Microsoft Graph interface, and Gmail mailboxes signed in through the browser usually send through Google’s Gmail interface); when you sign in to Gmail or Outlook in the browser, it opens the sign-in page of Google or Microsoft, after which the mailboxes signed in this way and imported Outlook mailboxes renew their authorization with Google or Microsoft as needed, and when you remove a Gmail mailbox signed in through the browser, it revokes the authorization with Google; mailboxes that are receiving mail stay connected in the background to receive new mail; Outlook mailboxes that are not receiving mail are checked once a day to see whether they still work; by default it downloads website icons from the websites of the senders of notification mail (you can turn this off under Settings › Data & Privacy); when you choose to show remote images, it downloads the images in a message; when you paste images from the web while writing a message, or continue editing a draft saved by a webmail client, it downloads those images;
 
@@ -230,7 +232,7 @@ In cases (1) to (4), data goes directly to the address you specify, the app stor
 
 When you search the web or open a web address from the Quick Panel, the Software only opens the page in your default browser. The browser connects to the network, and what you search for is sent to the search engine you choose.
 
-Commands run by Agent and the programs it starts (for example to download dependencies or push code) may connect to the network on their own. Where they connect is decided by those commands and programs, just as when you run them yourself. Pushing code, running downloaded scripts and similar operations ask you first (see 4.3).
+Commands run by Agent, scripts you write in Scheduled Tasks, and the programs they start (for example to download dependencies or push code) may connect to the network on their own. Where they connect is decided by those commands and programs, just as when you run them yourself. When Agent pushes code, runs downloaded scripts or does similar operations, it asks you first (see 4.3).
 
 4.3 When you use Agent and other AI features:
 
@@ -247,6 +249,8 @@ Commands run by Agent and the programs it starts (for example to download depend
 (6) MCP servers you add may be programs running on your computer or network services. You choose them and are responsible for them.
 
 (7) Agent sessions and logs, the full output of tools and the snapshots taken before files are changed are stored unencrypted in the application data folder on your computer. API keys and sensitive MCP server settings are stored in Windows Credential Manager. Request traces are kept in memory only and are cleared when you exit the Software.
+
+(8) When a scheduled task runs at its time, nobody is there to confirm: operations that would ask you first are not carried out, and they are recorded for you to review; if you later continue that session, it asks you as usual. When you click Run now, you can agree to “Allow for this task from now on”; after that, the same kind of operation does not ask you when the task runs at its time, and you can revoke each such permission in the task details. Operations that ask you every time cannot be agreed to this way. Scripts you write in a scheduled task are run directly by the Software at their time under your Windows account and are not checked by the rules above. For a script you mark “Run as administrator”, the Software asks you to confirm when you save it, and Windows may ask you to confirm again depending on your User Account Control settings; after you confirm, the Software uses administrator rights to register a task that runs with highest privileges in Windows Task Scheduler and stores the script in the “%ProgramData%\Avenlet” folder, which only administrators can change; from then on Windows runs it with administrator rights at its time without asking you. “Agent” cannot obtain administrator rights or change what the script does. A script run with administrator rights can change your whole computer; mark only scripts you trust. When you check “Wake the computer”, the Software registers a wake-up for that task in Windows Task Scheduler, and a sleeping computer is woken shortly before the task runs. These scheduled tasks and scripts are removed when you uninstall the Software. Tasks, run records and the output of scripts and web requests are stored unencrypted in the application data folder on your computer; request headers you mark as secret in web requests are stored in Windows Credential Manager.
 
 4.4 External MCP is off by default. When it is on, the Software accepts requests that carry a token only on the local address 127.0.0.1 and lets other programs on your computer (for example Claude Code or Codex) call the tools you expose. Content these programs obtain is sent to the services they connect to according to their own settings and is governed by the terms of those programs and services. The token is stored in Windows Credential Manager. The exposed tools include listing, searching and reading knowledge bases; only knowledge bases for which you have turned on “Let AI coding assistants search” in their settings and that are not marked sensitive can be read. The exposed tools also include phone tools, which can read the screen of a connected phone, simulate taps and typing, write files to the phone and run commands on it. This content is likewise sent to the services those programs connect to according to their own settings. These tools are on by default together with External MCP and can be turned off one by one. They cannot tell which phones may be changed, so turn them off before connecting a phone that must not be changed. The exposed tools also include searching, reading and drafting mail (but not sending). These tools are off by default and must be turned on separately in the External MCP settings. Once they are on, the programs that call them can read your mail and draft messages in your Drafts folder; the Software no longer asks you each time and only records which program read which messages and drafted which messages, and when. The records are kept for 30 days, and you can view and clear them under Settings › Data & Privacy.
 
@@ -280,7 +284,7 @@ Commands run by Agent and the programs it starts (for example to download depend
 
 (3) When you remove a mailbox, the Software deletes the messages cached on your computer, its settings, and the saved password and sign-in authorization; for a Gmail mailbox signed in through the browser, it also revokes the authorization with Google. Messages on the server are not affected.
 
-4.9 You can back up your data to a zip file under Settings › Data & Privacy. The backup file is not encrypted and contains Agent sessions, to-dos, knowledge base settings and imported files, mail settings, rules and drafts, and other settings, drafts and similar content, so keep it safe. Knowledge base indexes are not included; they are rebuilt after a restore, which requires embedding again. The full output of Agent’s tools, the snapshots taken before files are changed and the files in its temporary folders, cached mail, passwords and keys in Windows Credential Manager, and the clipboard history are not included either. Restoring from a backup replaces your current data; before that, the current data is saved as a separate copy. Restoring does not change anything in Credential Manager. In addition, the Agent session, to-do, knowledge base and mail settings databases are backed up automatically on your computer the first time they are opened each day.
+4.9 You can back up your data to a zip file under Settings › Data & Privacy. The backup file is not encrypted and contains Agent sessions and scheduled tasks, to-dos, knowledge base settings and imported files, mail settings, rules and drafts, and other settings, drafts and similar content, so keep it safe. Knowledge base indexes are not included; they are rebuilt after a restore, which requires embedding again. The full output of Agent’s tools and of scheduled tasks, the snapshots taken before files are changed and the files in its temporary folders, cached mail, passwords and keys in Windows Credential Manager, and the clipboard history are not included either. Restoring from a backup replaces your current data; before that, the current data is saved as a separate copy. Restoring does not change anything in Credential Manager. In addition, the Agent session, scheduled task, to-do, knowledge base and mail settings databases are backed up automatically on your computer the first time they are opened each day.
 
 4.10 Settings and drafts are stored in the application data folder on your computer. If you choose “Remember password”, the password is stored in Windows Credential Manager, and so are mailbox passwords and sign-in authorizations. When uninstalling, you can choose whether to delete the application data folder. Content in Windows Credential Manager is not deleted when you uninstall; delete it in the Software first, or in Windows Credential Manager.
 
