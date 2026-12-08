@@ -1,6 +1,6 @@
 Avenlet 用户许可协议
 
-版本：2026 年 12 月 3 日
+版本：2026 年 12 月 7 日
 
 【重要提示】请在安装或使用 Avenlet 之前仔细阅读本协议，特别是以粗体标出的、免除或限制责任以及限制你权利的条款。你安装、复制或使用本软件，即表示你已阅读并同意本协议；如果不同意，请不要安装或使用本软件。
 
@@ -40,25 +40,27 @@ Avenlet 用户许可协议
 
 （2）你使用「包名搜索」查询应用市场；
 
-（3）你使用 AI 功能（包括「Agent」、「定时任务」中的 AI 任务、「翻译」、「快捷面板」里的翻译，「待办」里的 AI 整理、拆成子任务、写总结，以及「知识库」的向量化和重排序）时，连接你在「设置 › AI」中配置的服务商，以及你添加的网络 MCP 服务器；「Agent」使用联网搜索时，由服务商代你上网搜索；
+（3）你使用 AI 功能（包括「Agent」、「定时任务」中的 AI 任务、「翻译」、「快捷面板」里的翻译，「待办」里的 AI 整理、拆成子任务、写总结，以及「知识库」的向量化和重排序）时，连接你在「设置 › AI」中配置的服务商，以及你添加的和你安装的插件带的网络 MCP 服务器；「Agent」使用联网搜索时，由服务商代你上网搜索；「Agent」的回答中列出来源时，默认从来源的网站下载网站图标（可以在「设置 › 数据与隐私」中关闭）；
 
 （4）你使用「邮件」时：连接你添加、导入的邮箱的收信和发信服务器（Outlook 邮箱一般通过微软的 Microsoft Graph 接口收发信，在浏览器中登录的 Gmail 邮箱一般通过 Google 的 Gmail 接口发信）；在浏览器中登录 Gmail、Outlook 时打开 Google、微软的登录页面，这样登录的邮箱和导入的 Outlook 邮箱此后按需向 Google、微软续期授权，删除在浏览器中登录的 Gmail 邮箱时向 Google 撤销授权；正在收信的邮箱在后台保持连接，接收新邮件；没有收信的 Outlook 邮箱每天检查一次是否仍能使用；默认从通知类邮件发件方的网站下载网站图标（可以在「设置 › 数据与隐私」中关闭）；你选择显示远程图片时，下载邮件中的图片；你写邮件时粘贴网上的图片、继续编辑网页版的草稿时，下载其中的图片；
 
-（5）检查和下载软件更新（见第五条）；
+（5）你在「设置 › AI › 插件」中添加或刷新插件市场、安装或更新插件、检查插件更新时：连接 GitHub（github.com 和 codeload.github.com）或你填写的地址，下载市场和插件的文件；通过其他 git 地址下载时，使用你电脑上安装的 git；
 
-（6）电脑缺少 WebView2 运行时，安装程序从微软下载。
+（6）检查和下载软件更新（见第五条）；
 
-第（1）至（4）种情况下，数据直接发送到你指定的地址、相应的应用市场、服务商、邮件服务器或网站，不经过我们。连接邮件服务器时，本软件会告知服务器本软件的名称和版本号；下载图片和网站图标时，对方网站能看到你的 IP 地址和访问时间。
+（7）电脑缺少 WebView2 运行时，安装程序从微软下载。
+
+第（1）至（5）种情况下，数据直接发送到你指定的地址、相应的应用市场、服务商、邮件服务器或网站，不经过我们。连接邮件服务器时，本软件会告知服务器本软件的名称和版本号；下载图片、网站图标以及插件和插件市场的文件时，对方网站能看到你的 IP 地址和访问时间。
 
 在「快捷面板」中进行网页搜索或打开网址时，本软件只是用你的默认浏览器打开相应网页，由浏览器联网，你搜索的内容会发送给你选择的搜索引擎。
 
-「Agent」运行的命令、你在「定时任务」中写的脚本，以及由它们启动的程序（例如下载依赖、推送代码）可能自行联网，连接到哪里由这些命令和程序决定，与你自己运行它们相同；其中「Agent」推送代码、执行下载的脚本等操作会先问你（见 4.3）。
+「Agent」运行的命令、你在「定时任务」中写的脚本、在你电脑上运行的 MCP 服务器程序（包括插件带的），以及由它们启动的程序（例如下载依赖、推送代码）可能自行联网，连接到哪里由这些命令和程序决定，与你自己运行它们相同；其中「Agent」推送代码、执行下载的脚本等操作会先问你（见 4.3）。
 
 4.3 使用「Agent」和其他 AI 功能时：
 
-（1）以下内容会发送给你选择的服务商：你输入的内容和附加的文件、图片；「Agent」读到的文件内容和命令的输出；工具读出的内容，例如手机上的文件和屏幕内容、数据库中的记录、你的待办、知识库中查到的段落、你的邮箱列表和你让「Agent」搜索、阅读的邮件（发件人、收件人、主题、正文和附件的名称），以及你添加的 MCP 服务器返回的内容；工作文件夹中的项目说明（AGENTS.md 或 CLAUDE.md）和你使用的 skills；运行环境的说明，即当天的日期和时区、Windows 和 PowerShell 的版本、工作文件夹的路径。服务商如何保存、使用这些内容，适用该服务商的服务条款和隐私政策。
+（1）以下内容会发送给你选择的服务商：你输入的内容和附加的文件、图片；「Agent」读到的文件内容和命令的输出；工具读出的内容，例如手机上的文件和屏幕内容、数据库中的记录、你的待办、知识库中查到的段落、你的邮箱列表和你让「Agent」搜索、阅读的邮件（发件人、收件人、主题、正文和附件的名称），以及你添加的和插件带的 MCP 服务器返回的内容；工作文件夹中的项目说明（AGENTS.md 或 CLAUDE.md）和你使用的 skills，包括会话开着的插件里的 skills 和命令；运行环境的说明，即当天的日期和时区、Windows 和 PowerShell 的版本、工作文件夹的路径。服务商如何保存、使用这些内容，适用该服务商的服务条款和隐私政策。
 
-（2）「Agent」读取、查找、修改工作文件夹中的文件，以及运行一般的命令时，不会先问你。规则判断为高危的操作会先问你，例如删除整个工作文件夹、写入工作文件夹以外的位置、推送代码（如 git push）、丢弃改动（如 git reset --hard）、修改注册表或系统服务、安装软件、结束其他程序、执行下载的脚本、读取工作文件夹中的 .env 和私钥这类文件。第一次操作某台手机、往手机上放文件、在手机上运行命令，以及调用你添加的 MCP 服务器的工具（你可以在设置中把某个 MCP 服务器设为不用问）时，也会先问你。「Agent」第一次使用邮件工具时会先问你；此后搜索、阅读和起草邮件时不会先问你，起草的邮件只保存到你的草稿箱；发送邮件时每次都会先问你，并显示这封邮件的发件邮箱、收件人、主题、附件和正文。问你时，你可以只同意这一次，也可以同意这个会话中的同类操作；看起来会破坏手机数据的命令，以及进入网络路径等少数操作，每次都会先问你。会话中含有知识库或邮件的内容后，可能把内容发送出去的工具（包括你设为不用问的 MCP 服务器的工具）、联网的命令，以及修改「Agent」以后会自动读取的说明文件，每次都会先问你；含有邮件的内容后，该会话的联网搜索会关闭。读取工作文件夹以外的 SSH 私钥、浏览器保存的密码和 Cookie、Windows 凭据这类受保护的文件，以及读写本软件自己的数据目录，会被直接拦下，你同意也不会执行。这些规则无法识别所有危险操作，尤其是通过脚本或其他程序间接进行的操作。
+（2）「Agent」读取、查找、修改工作文件夹中的文件，以及运行一般的命令时，不会先问你。规则判断为高危的操作会先问你，例如删除整个工作文件夹、写入工作文件夹以外的位置、推送代码（如 git push）、丢弃改动（如 git reset --hard）、修改注册表或系统服务、安装软件、结束其他程序、执行下载的脚本、读取工作文件夹中的 .env 和私钥这类文件。第一次操作某台手机、往手机上放文件、在手机上运行命令，以及调用你添加的和插件带的 MCP 服务器的工具（你可以在设置中把某个 MCP 服务器设为不用问）时，也会先问你。「Agent」第一次使用邮件工具时会先问你；此后搜索、阅读和起草邮件时不会先问你，起草的邮件只保存到你的草稿箱；发送邮件时每次都会先问你，并显示这封邮件的发件邮箱、收件人、主题、附件和正文。问你时，你可以只同意这一次，也可以同意这个会话中的同类操作；看起来会破坏手机数据的命令，以及进入网络路径等少数操作，每次都会先问你。会话中含有知识库或邮件的内容后，可能把内容发送出去的工具（包括你设为不用问的 MCP 服务器的工具）、联网的命令，以及修改「Agent」以后会自动读取的说明文件，每次都会先问你；含有邮件的内容后，该会话的联网搜索会关闭。读取工作文件夹以外的 SSH 私钥、浏览器保存的密码和 Cookie、Windows 凭据这类受保护的文件，以及读写本软件自己的数据目录，会被直接拦下，你同意也不会执行；其中会话开着的插件的文件可以读取和运行，但不能修改。这些规则无法识别所有危险操作，尤其是通过脚本或其他程序间接进行的操作。
 
 （3）「Agent」在你选定的工作文件夹中工作；没有选定时，使用本软件为该会话建立的临时文件夹，删除会话时一并删除。它以你的 Windows 账户运行，不在沙箱中，能做你的账户能做的事。它通过修改文件的工具做出的修改可以在本软件中撤销；命令做出的修改无法通过本软件撤销。
 
@@ -66,9 +68,9 @@ Avenlet 用户许可协议
 
 （5）发送之前，你应当确认自己有权把这些内容提供给该服务商，尤其是他人的个人信息和其他敏感数据。处理这类数据时，建议使用在你电脑上运行的模型（例如通过「OpenAI 兼容」方式接入的 Ollama、LM Studio）。
 
-（6）你添加的 MCP 服务器可能是在你电脑上运行的程序，也可能是网络服务，由你自行选择并负责。
+（6）你添加的 MCP 服务器可能是在你电脑上运行的程序，也可能是网络服务，由你自行选择并负责。你安装的插件同样由你自行选择并负责：它带的 skills 和命令会指导「Agent」怎么做，它带的 MCP 服务器程序以你的 Windows 账户运行、可能自行联网，它带的脚本可能被「Agent」运行。安装和更新插件之前，本软件会列出它会运行的程序、会连接的网址和带的脚本，你同意后才安装；这些内容之后有变化的，要你再同意一次。插件中本软件不支持的部分（例如钩子、子代理）不会运行，安装前也会列出来。插件可能含有误导「Agent」的说明或有害的程序，请只安装你信得过的插件。
 
-（7）「Agent」的会话和日志、工具的完整输出、修改文件前的快照，以不加密的形式保存在你电脑上的应用数据目录中；API 密钥和 MCP 服务器的敏感配置保存在 Windows 凭据管理器中；请求留档只保存在内存中，退出本软件即清除。
+（7）「Agent」的会话和日志、工具的完整输出、修改文件前的快照，以及下载安装的插件和插件自己的数据，以不加密的形式保存在你电脑上的应用数据目录中；API 密钥、MCP 服务器的敏感配置和插件中标为密文的设置值保存在 Windows 凭据管理器中；请求留档只保存在内存中，退出本软件即清除。
 
 （8）「定时任务」到点运行时没有人能确认：需要先问你的操作一律不执行，记录下来供你查看；你之后在该会话中继续对话时，照常先问你。你点「现在跑一次」时，可以同意「这个任务以后都允许」，此后该任务到点运行时，同类操作不再问你，你可以在任务详情中逐条撤销；每次都会先问你的操作不能这样同意。你在「定时任务」中写的脚本，由本软件按时以你的 Windows 账户直接运行，不经过上述规则。你勾选「用管理员权限跑」的脚本，保存时本软件会先请你确认，Windows 也可能按你的「用户账户控制」设置再请你确认一次；确认后，本软件以管理员权限在 Windows 计划任务中登记一条以最高权限运行的任务，并把脚本保存在只有管理员能修改的「%ProgramData%\Avenlet」文件夹中，此后到点由 Windows 以管理员权限运行，不再问你；「Agent」不能取得管理员权限，也不能改变脚本做什么。以管理员权限运行的脚本能改动整台电脑，请只勾选你信得过的脚本。你勾选「到点叫醒电脑」时，本软件在 Windows 计划任务中为该任务登记唤醒，电脑睡眠时会被提前唤醒。卸载本软件时，这些计划任务和脚本一并删除。任务、运行记录以及脚本和网页请求的输出，以不加密的形式保存在你电脑上的应用数据目录中；网页请求中你标为密钥的请求头保存在 Windows 凭据管理器中。
 
@@ -104,7 +106,7 @@ Avenlet 用户许可协议
 
 （3）删除邮箱时，本软件删除它在你电脑上缓存的邮件、它的设置、保存的密码和登录授权；在浏览器中登录的 Gmail 邮箱，同时向 Google 撤销授权。服务器上的邮件不受影响。
 
-4.9 你可以在「设置 › 数据与隐私」中把数据备份成一个 zip 文件。备份文件不加密，包含「Agent」的会话和定时任务、待办、知识库的设置和导入的文件、邮件的设置、规则和草稿，以及其他设置和草稿等内容，请妥善保管；知识库的索引不在备份中，恢复后会重新建立，需要重新向量化；「Agent」工具和定时任务的完整输出、修改文件前的快照和临时文件夹中的文件，缓存的邮件，Windows 凭据管理器中的密码和密钥，以及剪贴板历史，也不在备份中。从备份恢复会替换当前的数据，替换前会把当前的数据另存一份；恢复不会改动凭据管理器中的内容。此外，「Agent」会话和定时任务、待办、知识库和邮件设置的数据库每天第一次打开时，会在你的电脑上自动备份一份。
+4.9 你可以在「设置 › 数据与隐私」中把数据备份成一个 zip 文件。备份文件不加密，包含「Agent」的会话和定时任务、待办、知识库的设置和导入的文件、邮件的设置、规则和草稿，以及其他设置和草稿等内容，请妥善保管；知识库的索引不在备份中，恢复后会重新建立，需要重新向量化；「Agent」工具和定时任务的完整输出、修改文件前的快照和临时文件夹中的文件，下载安装的插件的文件和插件自己的数据（备份中只记着装了哪些插件，恢复后可以重新下载），缓存的邮件，Windows 凭据管理器中的密码和密钥，以及剪贴板历史，也不在备份中。从备份恢复会替换当前的数据，替换前会把当前的数据另存一份；恢复不会改动凭据管理器中的内容。此外，「Agent」会话和定时任务、待办、知识库和邮件设置的数据库每天第一次打开时，会在你的电脑上自动备份一份。
 
 4.10 设置、草稿等内容保存在你电脑上的应用数据目录；你勾选“记住密码”时的密码，以及邮箱的密码和登录授权，保存在 Windows 凭据管理器中。卸载时可以选择是否一并删除应用数据目录；保存在 Windows 凭据管理器中的内容不会随卸载删除，可以先在本软件中删除，或在 Windows 的「凭据管理器」中删除。
 
@@ -154,7 +156,7 @@ Avenlet 用户许可协议
 
 9.3 AI 生成的内容（包括回答、翻译、整理出的待办和总结），以及「Agent」修改的文件、运行的命令，由你选择的模型决定，可能不准确、不完整，甚至造成损失；根据知识库作出的回答及其标注的出处也可能有误。请自行核实后再使用，尤其是用于报告、决策等重要用途时。文件、网页、手机屏幕、知识库和邮件中的内容可能含有试图指使模型的文字，本软件会告知模型这些内容只是资料，按 4.3 的规则在高危操作前征询你的确认，并在会话含有知识库或邮件的内容时，对可能把内容发送出去的操作逐次征询你的确认，但无法完全防止。AI 起草的邮件可能不准确，发送前请核对确认框中的内容。在法律允许的最大范围内，我们不对这些内容以及因依赖它们造成的损失负责。
 
-9.4 AI 服务商（包括它们提供的联网搜索）、邮件服务商（例如腾讯、Google、微软）、MCP 服务器、调用「对外 MCP」的程序、「Agent」运行的第三方程序，以及 Everything、搜索引擎等第三方软件和服务，都由第三方提供，我们不对它们的内容、可用性、安全性和收费负责；使用它们产生的费用由你自行承担。
+9.4 AI 服务商（包括它们提供的联网搜索）、邮件服务商（例如腾讯、Google、微软）、MCP 服务器、插件和插件市场、调用「对外 MCP」的程序、「Agent」运行的第三方程序，以及 Everything、搜索引擎等第三方软件和服务，都由第三方提供，我们不对它们的内容、可用性、安全性和收费负责；使用它们产生的费用由你自行承担。
 
 9.5 依照法律规定不得免除或限制的责任，不受本条限制。
 
@@ -180,7 +182,7 @@ Avenlet 用户许可协议
 
 Avenlet End User License Agreement (English translation)
 
-Version: December 3, 2026. This translation is for reference only. If it differs from the Chinese version, the Chinese version prevails.
+Version: December 7, 2026. This translation is for reference only. If it differs from the Chinese version, the Chinese version prevails.
 
 IMPORTANT: Please read this agreement carefully before installing or using Avenlet, especially the terms in bold that exclude or limit liability or restrict your rights. By installing, copying or using the Software you agree to this agreement. If you do not agree, do not install or use the Software.
 
@@ -220,25 +222,27 @@ IMPORTANT: Please read this agreement carefully before installing or using Avenl
 
 (2) you use App Search to query app stores;
 
-(3) you use AI features (Agent, AI tasks in Scheduled Tasks, Translate, translation in the Quick Panel, the AI organize, split into subtasks and summary features in To-do, and the embedding and reranking in Knowledge Base), which connect to the providers you configure in Settings › AI and to the network MCP servers you add; when Agent uses web search, the provider searches the web for you;
+(3) you use AI features (Agent, AI tasks in Scheduled Tasks, Translate, translation in the Quick Panel, the AI organize, split into subtasks and summary features in To-do, and the embedding and reranking in Knowledge Base), which connect to the providers you configure in Settings › AI and to the network MCP servers you add or that come with plugins you install; when Agent uses web search, the provider searches the web for you; when an Agent answer lists its sources, by default it downloads website icons from those websites (you can turn this off under Settings › Data & Privacy);
 
 (4) you use Mail: it connects to the incoming and outgoing mail servers of the mailboxes you add or import (Outlook mailboxes usually send and receive through Microsoft’s Microsoft Graph interface, and Gmail mailboxes signed in through the browser usually send through Google’s Gmail interface); when you sign in to Gmail or Outlook in the browser, it opens the sign-in page of Google or Microsoft, after which the mailboxes signed in this way and imported Outlook mailboxes renew their authorization with Google or Microsoft as needed, and when you remove a Gmail mailbox signed in through the browser, it revokes the authorization with Google; mailboxes that are receiving mail stay connected in the background to receive new mail; Outlook mailboxes that are not receiving mail are checked once a day to see whether they still work; by default it downloads website icons from the websites of the senders of notification mail (you can turn this off under Settings › Data & Privacy); when you choose to show remote images, it downloads the images in a message; when you paste images from the web while writing a message, or continue editing a draft saved by a webmail client, it downloads those images;
 
-(5) it checks for and downloads updates (see section 5);
+(5) you add or refresh a plugin marketplace, install or update a plugin, or check for plugin updates under Settings › AI › Plugins: it connects to GitHub (github.com and codeload.github.com) or the address you enter to download the files of the marketplace and the plugin; downloads from other git addresses use the git installed on your computer;
 
-(6) the installer downloads the WebView2 runtime from Microsoft because your computer lacks it.
+(6) it checks for and downloads updates (see section 5);
 
-In cases (1) to (4), data goes directly to the address you specify, the app store, the provider, the mail server or the website, not through us. When connecting to mail servers, the Software tells them its name and version number; when images and website icons are downloaded, the websites concerned can see your IP address and the time of access.
+(7) the installer downloads the WebView2 runtime from Microsoft because your computer lacks it.
+
+In cases (1) to (5), data goes directly to the address you specify, the app store, the provider, the mail server or the website, not through us. When connecting to mail servers, the Software tells them its name and version number; when images, website icons and the files of plugins and plugin marketplaces are downloaded, the websites concerned can see your IP address and the time of access.
 
 When you search the web or open a web address from the Quick Panel, the Software only opens the page in your default browser. The browser connects to the network, and what you search for is sent to the search engine you choose.
 
-Commands run by Agent, scripts you write in Scheduled Tasks, and the programs they start (for example to download dependencies or push code) may connect to the network on their own. Where they connect is decided by those commands and programs, just as when you run them yourself. When Agent pushes code, runs downloaded scripts or does similar operations, it asks you first (see 4.3).
+Commands run by Agent, scripts you write in Scheduled Tasks, MCP server programs running on your computer (including those that come with plugins), and the programs they start (for example to download dependencies or push code) may connect to the network on their own. Where they connect is decided by those commands and programs, just as when you run them yourself. When Agent pushes code, runs downloaded scripts or does similar operations, it asks you first (see 4.3).
 
 4.3 When you use Agent and other AI features:
 
-(1) The following are sent to the provider you choose: what you type and the files and images you attach; the file contents Agent reads and the output of its commands; the content tools read, for example files and screen content on a phone, records in a database, your to-dos, passages found in a knowledge base, your list of mailboxes and the messages you have Agent search and read (senders, recipients, subjects, bodies and the names of attachments), and what the MCP servers you add return; the project instructions in the working folder (AGENTS.md or CLAUDE.md) and the skills you use; and a description of the environment, namely the date and time zone, the versions of Windows and PowerShell, and the path of the working folder. How the provider stores and uses this content is governed by its terms of service and privacy policy.
+(1) The following are sent to the provider you choose: what you type and the files and images you attach; the file contents Agent reads and the output of its commands; the content tools read, for example files and screen content on a phone, records in a database, your to-dos, passages found in a knowledge base, your list of mailboxes and the messages you have Agent search and read (senders, recipients, subjects, bodies and the names of attachments), and what the MCP servers you add or that come with plugins return; the project instructions in the working folder (AGENTS.md or CLAUDE.md) and the skills you use, including the skills and commands of the plugins turned on for the session; and a description of the environment, namely the date and time zone, the versions of Windows and PowerShell, and the path of the working folder. How the provider stores and uses this content is governed by its terms of service and privacy policy.
 
-(2) Agent does not ask you before reading, finding or changing files in the working folder, or before running ordinary commands. Operations that the rules judge to be high-risk ask you first, for example deleting the whole working folder, writing outside the working folder, pushing code (such as git push), discarding changes (such as git reset --hard), changing the registry or system services, installing software, ending other programs, running downloaded scripts, and reading .env files, private keys and similar files in the working folder. Operating a phone for the first time, putting files on a phone, running commands on a phone and calling tools of MCP servers you add (you can set an MCP server not to ask in Settings) also ask you first. The first time Agent uses the mail tools, it asks you first; after that, searching, reading and drafting messages do not ask you, and drafted messages are only saved to your Drafts folder; sending a message asks you every time and shows the sending mailbox, recipients, subject, attachments and body of that message. When asked, you can agree just this once or agree to the same kind of operation for this session; commands that look like they would destroy data on a phone and a few other operations such as entering network paths ask you every time. Once a session contains knowledge base or mail content, tools that may send content out (including tools of MCP servers you have set not to ask), commands that connect to the network, and changes to the instruction files that Agent reads automatically later ask you every time; once it contains mail content, web search is turned off for that session. Reading protected files outside the working folder, such as SSH private keys, passwords and cookies saved by browsers and Windows credentials, and reading or writing the Software’s own data folder are blocked outright and are not carried out even if you agree. These rules cannot recognize every dangerous operation, especially operations performed indirectly through scripts or other programs.
+(2) Agent does not ask you before reading, finding or changing files in the working folder, or before running ordinary commands. Operations that the rules judge to be high-risk ask you first, for example deleting the whole working folder, writing outside the working folder, pushing code (such as git push), discarding changes (such as git reset --hard), changing the registry or system services, installing software, ending other programs, running downloaded scripts, and reading .env files, private keys and similar files in the working folder. Operating a phone for the first time, putting files on a phone, running commands on a phone and calling tools of MCP servers you add or that come with plugins (you can set an MCP server not to ask in Settings) also ask you first. The first time Agent uses the mail tools, it asks you first; after that, searching, reading and drafting messages do not ask you, and drafted messages are only saved to your Drafts folder; sending a message asks you every time and shows the sending mailbox, recipients, subject, attachments and body of that message. When asked, you can agree just this once or agree to the same kind of operation for this session; commands that look like they would destroy data on a phone and a few other operations such as entering network paths ask you every time. Once a session contains knowledge base or mail content, tools that may send content out (including tools of MCP servers you have set not to ask), commands that connect to the network, and changes to the instruction files that Agent reads automatically later ask you every time; once it contains mail content, web search is turned off for that session. Reading protected files outside the working folder, such as SSH private keys, passwords and cookies saved by browsers and Windows credentials, and reading or writing the Software’s own data folder are blocked outright and are not carried out even if you agree; within it, the files of the plugins turned on for the session can be read and run but not changed. These rules cannot recognize every dangerous operation, especially operations performed indirectly through scripts or other programs.
 
 (3) Agent works in the working folder you choose. If you choose none, it uses a temporary folder that the Software creates for the session and deletes together with the session. It runs under your Windows account, not in a sandbox, and can do what your account can do. Changes it makes with its file-editing tools can be undone in the Software; changes made by commands cannot be undone through the Software.
 
@@ -246,9 +250,9 @@ Commands run by Agent, scripts you write in Scheduled Tasks, and the programs th
 
 (5) Before sending, you must make sure you are entitled to provide the content to that provider, especially other people’s personal information and other sensitive data. For such data we recommend models that run on your computer (for example Ollama or LM Studio connected as “OpenAI-compatible”).
 
-(6) MCP servers you add may be programs running on your computer or network services. You choose them and are responsible for them.
+(6) MCP servers you add may be programs running on your computer or network services. You choose them and are responsible for them. You likewise choose the plugins you install and are responsible for them: their skills and commands guide what Agent does, their MCP server programs run under your Windows account and may connect to the network, and their scripts may be run by Agent. Before you install or update a plugin, the Software lists the programs it will run, the addresses it will connect to and the scripts it contains, and installs it only after you agree; if these change later, you are asked to agree again. Parts of a plugin the Software does not support (for example hooks and subagents) are not run, and they are also listed before you install. A plugin may contain instructions that mislead Agent or harmful programs; install only plugins you trust.
 
-(7) Agent sessions and logs, the full output of tools and the snapshots taken before files are changed are stored unencrypted in the application data folder on your computer. API keys and sensitive MCP server settings are stored in Windows Credential Manager. Request traces are kept in memory only and are cleared when you exit the Software.
+(7) Agent sessions and logs, the full output of tools, the snapshots taken before files are changed, and the plugins you download and install and their own data are stored unencrypted in the application data folder on your computer. API keys, sensitive MCP server settings and plugin settings marked as secret are stored in Windows Credential Manager. Request traces are kept in memory only and are cleared when you exit the Software.
 
 (8) When a scheduled task runs at its time, nobody is there to confirm: operations that would ask you first are not carried out, and they are recorded for you to review; if you later continue that session, it asks you as usual. When you click Run now, you can agree to “Allow for this task from now on”; after that, the same kind of operation does not ask you when the task runs at its time, and you can revoke each such permission in the task details. Operations that ask you every time cannot be agreed to this way. Scripts you write in a scheduled task are run directly by the Software at their time under your Windows account and are not checked by the rules above. For a script you mark “Run as administrator”, the Software asks you to confirm when you save it, and Windows may ask you to confirm again depending on your User Account Control settings; after you confirm, the Software uses administrator rights to register a task that runs with highest privileges in Windows Task Scheduler and stores the script in the “%ProgramData%\Avenlet” folder, which only administrators can change; from then on Windows runs it with administrator rights at its time without asking you. “Agent” cannot obtain administrator rights or change what the script does. A script run with administrator rights can change your whole computer; mark only scripts you trust. When you check “Wake the computer”, the Software registers a wake-up for that task in Windows Task Scheduler, and a sleeping computer is woken shortly before the task runs. These scheduled tasks and scripts are removed when you uninstall the Software. Tasks, run records and the output of scripts and web requests are stored unencrypted in the application data folder on your computer; request headers you mark as secret in web requests are stored in Windows Credential Manager.
 
@@ -284,7 +288,7 @@ Commands run by Agent, scripts you write in Scheduled Tasks, and the programs th
 
 (3) When you remove a mailbox, the Software deletes the messages cached on your computer, its settings, and the saved password and sign-in authorization; for a Gmail mailbox signed in through the browser, it also revokes the authorization with Google. Messages on the server are not affected.
 
-4.9 You can back up your data to a zip file under Settings › Data & Privacy. The backup file is not encrypted and contains Agent sessions and scheduled tasks, to-dos, knowledge base settings and imported files, mail settings, rules and drafts, and other settings, drafts and similar content, so keep it safe. Knowledge base indexes are not included; they are rebuilt after a restore, which requires embedding again. The full output of Agent’s tools and of scheduled tasks, the snapshots taken before files are changed and the files in its temporary folders, cached mail, passwords and keys in Windows Credential Manager, and the clipboard history are not included either. Restoring from a backup replaces your current data; before that, the current data is saved as a separate copy. Restoring does not change anything in Credential Manager. In addition, the Agent session, scheduled task, to-do, knowledge base and mail settings databases are backed up automatically on your computer the first time they are opened each day.
+4.9 You can back up your data to a zip file under Settings › Data & Privacy. The backup file is not encrypted and contains Agent sessions and scheduled tasks, to-dos, knowledge base settings and imported files, mail settings, rules and drafts, and other settings, drafts and similar content, so keep it safe. Knowledge base indexes are not included; they are rebuilt after a restore, which requires embedding again. The full output of Agent’s tools and of scheduled tasks, the snapshots taken before files are changed and the files in its temporary folders, the files of downloaded plugins and the plugins’ own data (the backup only records which plugins are installed, and they can be downloaded again after a restore), cached mail, passwords and keys in Windows Credential Manager, and the clipboard history are not included either. Restoring from a backup replaces your current data; before that, the current data is saved as a separate copy. Restoring does not change anything in Credential Manager. In addition, the Agent session, scheduled task, to-do, knowledge base and mail settings databases are backed up automatically on your computer the first time they are opened each day.
 
 4.10 Settings and drafts are stored in the application data folder on your computer. If you choose “Remember password”, the password is stored in Windows Credential Manager, and so are mailbox passwords and sign-in authorizations. When uninstalling, you can choose whether to delete the application data folder. Content in Windows Credential Manager is not deleted when you uninstall; delete it in the Software first, or in Windows Credential Manager.
 
@@ -334,7 +338,7 @@ Commands run by Agent, scripts you write in Scheduled Tasks, and the programs th
 
 9.3 AI-generated content (including answers, translations, organized to-dos and summaries), as well as the files Agent changes and the commands it runs, are decided by the model you choose and may be inaccurate or incomplete, or even cause loss; answers based on a knowledge base and the sources they cite may also be wrong. Verify them before use, especially for important purposes such as reports and decisions. Files, web pages, phone screens, knowledge bases and mail may contain text that tries to instruct the model. The Software tells the model that such content is reference material only, asks for your confirmation before high-risk operations under the rules in 4.3 and, while a session contains knowledge base or mail content, asks you each time before an operation that may send content out, but it cannot fully prevent this. Messages drafted by AI may be inaccurate; check the content in the confirmation box before sending. To the maximum extent permitted by law, we are not responsible for such content or for any loss caused by relying on it.
 
-9.4 AI providers (including the web search they provide), email providers (for example Tencent, Google and Microsoft), MCP servers, programs that call External MCP, third-party programs run by Agent, and third-party software and services such as Everything and search engines are provided by third parties. We are not responsible for their content, availability, security or charges, and you bear any fees for using them.
+9.4 AI providers (including the web search they provide), email providers (for example Tencent, Google and Microsoft), MCP servers, plugins and plugin marketplaces, programs that call External MCP, third-party programs run by Agent, and third-party software and services such as Everything and search engines are provided by third parties. We are not responsible for their content, availability, security or charges, and you bear any fees for using them.
 
 9.5 Liability that cannot be excluded or limited under applicable law is not affected by this section.
 
