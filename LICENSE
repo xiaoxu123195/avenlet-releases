@@ -1,6 +1,6 @@
 Avenlet 用户许可协议
 
-版本：2026 年 12 月 27 日
+版本：2026 年 12 月 28 日
 
 【重要提示】请在安装或使用 Avenlet 之前仔细阅读本协议，特别是以粗体标出的、免除或限制责任以及限制你权利的条款。你安装、复制或使用本软件，即表示你已阅读并同意本协议；如果不同意，请不要安装或使用本软件。
 
@@ -89,6 +89,8 @@ Avenlet 用户许可协议
 4.4 「对外 MCP」默认关闭。开启后，本软件只在本机地址 127.0.0.1 上接受带令牌的请求，把你开放的工具提供给你电脑上的其他程序（例如 Claude Code、Codex）调用；这些程序取得的内容会按它们自己的设置发送给它们连接的服务，适用这些程序和服务的条款。令牌保存在 Windows 凭据管理器中。开放的工具包括知识库的列出、搜索和读取；只有你在知识库设置中打开了「给 AI 编程助手查」、且未标为敏感的知识库，才能被读取。开放的工具还包括操作手机的工具：可以读取连着的手机的屏幕内容、模拟点击和输入、往手机写文件、在手机上执行命令，这些内容同样会按这些程序自己的设置发送给它们连接的服务。这类工具随「对外 MCP」一起默认开放，可以逐个关闭；它们分不清哪台手机可以改动，连接不能改动的手机时请先关闭。开放的工具还包括邮件的搜索、阅读和起草（不包括发送）。这类工具默认关闭，需要你在「对外 MCP」的设置中单独打开；打开后，调用它们的程序可以读取你的邮件、在你的草稿箱中起草邮件，本软件不再逐次询问，只记录哪个程序在什么时间读取了哪些邮件、起草了哪些邮件，记录保留 30 天，可以在「设置 › 数据与隐私」中查看和清空。
 
 「磁盘清理」在本机扫描文件和目录的属性。体检标准浏览器缓存时，还会在本机核对上次版本、配置目录登记、位置策略和缓存索引结构。这些核对信息不发送给模型或外部客户端。空间历史默认关闭，按盘或目录开启后，本机保留最近 30 天内的目录名称、层级和占用等摘要。清理结果摘要在本机保留 30 天。两类记录均未加密，可分别清空。
+
+快速体检使用本机规则，不联网下载规则。规则的启停状态、自定义规则的名称、目录路径和标识、文件名匹配和排除条件、保留天数及是否包含子目录，均在本机未加密保存，不随应用数据备份。自定义规则保存后默认停用，可在「清理规则」中移除。启用后仅在本机显示匹配结果，不会据此删除文件，也不会将自定义规则或匹配结果发送给 Agent、模型或外部客户端。手动导出的规则文件包含名称和筛选条件，不含绑定的目录路径和标识。
 
 「Agent」与「对外 MCP」的磁盘工具分别设置，默认均关闭。开启后，「Agent」按你本轮明确指定的范围操作。「对外 MCP」的查询权限适用于所有持有同一令牌的本机客户端，限你选定的盘或目录。按需扫描和申请清理需分别授权。这些设置跨会话保留，可随时撤销。模型或获授权的客户端可收到占用和变化统计、文件和目录的别名、应用名称、缓存类别及处理结果等摘要。磁盘工具不会向它们返回文件内容、真实文件名或完整路径。你在对话中输入的路径仍按 4.3 发送。每次清理均须你在本机确认，清理后无法撤销。
 
@@ -200,7 +202,7 @@ Avenlet 用户许可协议
 
 Avenlet End User License Agreement (English translation)
 
-Version: December 27, 2026. This translation is for reference only. If it differs from the Chinese version, the Chinese version prevails.
+Version: December 28, 2026. This translation is for reference only. If it differs from the Chinese version, the Chinese version prevails.
 
 IMPORTANT: Please read this agreement carefully before installing or using Avenlet, especially the terms in bold that exclude or limit liability or restrict your rights. By installing, copying or using the Software you agree to this agreement. If you do not agree, do not install or use the Software.
 
@@ -289,6 +291,8 @@ The Software stores original images, prompts and version records unencrypted in 
 4.4 External MCP is off by default. When it is on, the Software accepts requests that carry a token only on the local address 127.0.0.1 and lets other programs on your computer (for example Claude Code or Codex) call the tools you expose. Content these programs obtain is sent to the services they connect to according to their own settings and is governed by the terms of those programs and services. The token is stored in Windows Credential Manager. The exposed tools include listing, searching and reading knowledge bases; only knowledge bases for which you have turned on “Let AI coding assistants search” in their settings and that are not marked sensitive can be read. The exposed tools also include phone tools, which can read the screen of a connected phone, simulate taps and typing, write files to the phone and run commands on it. This content is likewise sent to the services those programs connect to according to their own settings. These tools are on by default together with External MCP and can be turned off one by one. They cannot tell which phones may be changed, so turn them off before connecting a phone that must not be changed. The exposed tools also include searching, reading and drafting mail (but not sending). These tools are off by default and must be turned on separately in the External MCP settings. Once they are on, the programs that call them can read your mail and draft messages in your Drafts folder; the Software no longer asks you each time and only records which program read which messages and drafted which messages, and when. The records are kept for 30 days, and you can view and clear them under Settings › Data & Privacy.
 
 Disk Cleanup scans file and folder metadata on your computer. For supported browser caches, the local check also verifies the last browser version, registered profile folders, location policies and cache index structures. These details are not sent to models or external clients. Space history is off by default. If you enable it for a drive or folder, the Software keeps local summaries of folder names, hierarchy and space usage for up to 30 days. It keeps local cleanup summaries for 30 days. Both sets of records are unencrypted and can be cleared separately.
+
+Quick Check uses local rules and does not download rules over the network. The Software stores rule settings on this computer without encryption and excludes them from application backups. These settings include whether each rule is enabled and, for custom rules, the rule name, folder path and identifier, file name patterns and exclusions, retention period in days and whether to include subfolders. Custom rules are disabled when saved. You can remove them under Cleanup Rules. When enabled, they only show matches locally. The Software does not delete files based on custom rules or send those rules or their matches to Agent, models or external clients. A manually exported rule file includes the name and filters but omits the linked folder path and identifier.
 
 Disk tools for Agent and External MCP are off by default and have separate controls. Agent acts within the scope you explicitly specify in your current request. All local clients with the same External MCP token share access to summaries for the drive or folder you select. Starting scans and requesting cleanup each require a separate grant. These settings persist across sessions and you can revoke access at any time. Your model or an authorized client may receive usage and change statistics, file and folder aliases, application names, cache categories and results. These summaries omit file contents, actual file names and full paths. Paths you enter in a conversation are still sent as described in 4.3. Each cleanup requires your confirmation on this computer and cannot be undone.
 
